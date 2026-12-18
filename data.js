@@ -19,7 +19,7 @@ const GROUPS = [
           "Evol: Thao túng năng lượng",
         ],
         "kind": "basic",
-        "image": "assets/profile.PNG",
+        "image": "assets/profile.png",
         "video": "",
         "imageScale": 1.5,
         "imagePosition": [
@@ -48,7 +48,7 @@ const GROUPS = [
           "Cuộc sống của một nhân vật lớn hóa ra giản dị đến vậy..."
         ],
         "kind": "list",
-        "image": "assets/basicinfor.PNG",
+        "image": "assets/basicinfor.png",
         "video": "",
         "imageScale": 1,
         "imagePosition": [
@@ -63,7 +63,7 @@ const GROUPS = [
           "Thế nhưng, đã một khoảng thời gian dài không ai còn nắm được tung tích của hắn nữa."
         ],
         "kind": "prose",
-        "image": "assets/basicinfor.PNG",
+        "image": "assets/basicinfor.png",
         "video": "",
         "imageScale": 1,
         "imagePosition": [
@@ -80,7 +80,7 @@ const GROUPS = [
           "Anh luôn cài một chiếc ghim đỏ mang hình quạ đen, giống hệt chiếc ghim mà anh từng trao cho \"em\". Một chi tiết nhỏ mang dấu ấn âm thầm khẳng định sự liên kết không thể gọi tên giữa hai người."
         ],
         "kind": "prose",
-        "image": "assets/basicinfor.PNG",
+        "image": "assets/basicinfor.png",
         "video": "",
         "imageScale": 1,
         "imagePosition": [
@@ -99,7 +99,7 @@ const GROUPS = [
           "Đôi lúc, Sylus nói chuyện với giọng điệu kiêu ngạo đến mức khó phân biệt liệu anh đang trêu chọc hay thật lòng. Nhưng phần lớn thời gian... đáp án thường là cả hai."
         ],
         "kind": "prose",
-        "image": "assets/basicinfor.PNG",
+        "image": "assets/basicinfor.png",
         "video": "",
         "imageScale": 1,
         "imagePosition": [
