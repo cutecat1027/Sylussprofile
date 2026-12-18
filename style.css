@@ -16,7 +16,7 @@
 
 body {
     margin: 0;
-    background: transparent;
+    background: #0d0505;
     color: var(--ink);
     font-family: var(--font)
 }
